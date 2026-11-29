@@ -40,7 +40,7 @@ function setLanguage(next, persist = true) {
   $('#prompt-text').dir = language === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('.catalogue-download').forEach(link => {
     const name = `The-Prompted-Catalogue-${language.toUpperCase()}.pdf`;
-    link.href = `/assets/${name}?v=15`;
+    link.href = `assets/${name}?v=15`;
     link.download = name;
   });
   document.querySelectorAll('[data-output-image]').forEach(image => {
